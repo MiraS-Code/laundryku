@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginVertical="6dp"
+    app:cardCornerRadius="12dp"
+    app:cardElevation="2dp">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="16dp">
+
+        <ImageView
+            android:id="@+id/img_pesanan"
+            android:layout_width="45dp"
+            android:layout_height="45dp"
+            android:src="@android:drawable/sym_def_app_icon"
+            android:layout_centerVertical="true"/>
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_toRightOf="@id/img_pesanan"
+            android:layout_marginStart="12dp">
+            <TextView
+                android:id="@+id/tv_pesanan_jenis"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Cuci Setrika"
+                android:textStyle="bold"
+                android:textColor="@color/text_dark"
+                android:textSize="14sp"/>
+            <TextView
+                android:id="@+id/tv_pesanan_detail"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="3 Kg • 7 July 2026"
+                android:textColor="@color/text_muted"
+                android:textSize="11sp"
+                android:layout_marginTop="2dp"/>
+            <TextView
+                android:id="@+id/tv_pesanan_harga"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Rp 30.000"
+                android:textColor="@color/colorPrimary"
+                android:textStyle="bold"
+                android:textSize="13sp"
+                android:layout_marginTop="4dp"/>
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_alignParentRight="true"
+            android:gravity="end">
+            <TextView
+                android:id="@+id/tv_status"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="DIPROSES"
+                android:textColor="@color/status_proses_text"
+                android:background="@drawable/bg_status_proses"
+                android:textSize="10sp"
+                android:textStyle="bold"
+                android:paddingHorizontal="10dp"
+                android:paddingVertical="4dp"/>
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Estimasi selesai"
+                android:textColor="@color/text_muted"
+                android:textSize="10sp"
+                android:layout_marginTop="6dp"/>
+            <TextView
+                android:id="@+id/tv_estimasi"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="8 July 2026"
+                android:textColor="@color/text_dark"
+                android:textSize="11sp"
+                android:textStyle="bold"/>
+        </LinearLayout>
+    </RelativeLayout>
+</androidx.cardview.widget.CardView>
